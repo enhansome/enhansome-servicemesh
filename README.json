@@ -19,7 +19,7 @@
             "open_issues": 239,
             "owner": "Kong",
             "repo": "kong",
-            "stars": 44425,
+            "stars": 44427,
             "topics": [
               "ai",
               "ai-gateway",
@@ -57,11 +57,11 @@
             "id": 4710920,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T12:49:21Z",
-            "open_issues": 1075,
+            "last_commit": "2026-11-28T06:31:45Z",
+            "open_issues": 1076,
             "owner": "apache",
             "repo": "dubbo",
-            "stars": 41573,
+            "stars": 41569,
             "topics": [
               "distributed-systems",
               "dubbo",
@@ -94,7 +94,7 @@
             "open_issues": 1452,
             "owner": "hashicorp",
             "repo": "consul",
-            "stars": 30126,
+            "stars": 30127,
             "topics": [
               "api-gateway",
               "consul",
@@ -123,7 +123,7 @@
             "open_issues": 48,
             "owner": "TarsCloud",
             "repo": "Tars",
-            "stars": 10076,
+            "stars": 10075,
             "topics": [
               "high-availability",
               "high-performance",
@@ -228,8 +228,8 @@
             "id": 107708884,
             "language": "Go",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-27T02:39:54Z",
-            "open_issues": 26,
+            "last_commit": "2026-11-28T12:42:08Z",
+            "open_issues": 27,
             "owner": "envoyproxy",
             "repo": "go-control-plane",
             "stars": 1745,
@@ -363,7 +363,7 @@
             "open_issues": 30,
             "owner": "mfornos",
             "repo": "awesome-microservices",
-            "stars": 14596,
+            "stars": 14594,
             "topics": [
               "awesome",
               "cloud-computing",
@@ -400,7 +400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-27T19:27:38.877Z",
+    "last_updated": "2026-11-28T18:13:32.715Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of tools implements the concept of Server Mesh",
