@@ -19,7 +19,7 @@
             "open_issues": 239,
             "owner": "Kong",
             "repo": "kong",
-            "stars": 44427,
+            "stars": 44431,
             "topics": [
               "ai",
               "ai-gateway",
@@ -57,11 +57,11 @@
             "id": 4710920,
             "language": "Java",
             "license": "Apache-2.0",
-            "last_commit": "2026-11-28T06:31:45Z",
-            "open_issues": 1076,
+            "last_commit": "2026-11-29T09:14:25Z",
+            "open_issues": 1079,
             "owner": "apache",
             "repo": "dubbo",
-            "stars": 41569,
+            "stars": 41571,
             "topics": [
               "distributed-systems",
               "dubbo",
@@ -90,11 +90,11 @@
             "id": 14125254,
             "language": "Go",
             "license": "NOASSERTION",
-            "last_commit": "2026-11-27T12:23:34Z",
-            "open_issues": 1452,
+            "last_commit": "2026-11-29T18:23:51Z",
+            "open_issues": 1450,
             "owner": "hashicorp",
             "repo": "consul",
-            "stars": 30127,
+            "stars": 30128,
             "topics": [
               "api-gateway",
               "consul",
@@ -123,7 +123,7 @@
             "open_issues": 48,
             "owner": "TarsCloud",
             "repo": "Tars",
-            "stars": 10075,
+            "stars": 10076,
             "topics": [
               "high-availability",
               "high-performance",
@@ -206,7 +206,7 @@
             "open_issues": 298,
             "owner": "mosn",
             "repo": "mosn",
-            "stars": 4507,
+            "stars": 4508,
             "topics": [
               "data-plane",
               "proxy",
@@ -360,10 +360,10 @@
             "language": null,
             "license": "CC0-1.0",
             "last_commit": "2026-08-20T15:52:41Z",
-            "open_issues": 30,
+            "open_issues": 31,
             "owner": "mfornos",
             "repo": "awesome-microservices",
-            "stars": 14594,
+            "stars": 14597,
             "topics": [
               "awesome",
               "cloud-computing",
@@ -400,7 +400,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T18:13:32.715Z",
+    "last_updated": "2026-11-29T18:41:18.617Z",
     "original_repository_info": {
       "archived": false,
       "description": "A curated list of tools implements the concept of Server Mesh",
